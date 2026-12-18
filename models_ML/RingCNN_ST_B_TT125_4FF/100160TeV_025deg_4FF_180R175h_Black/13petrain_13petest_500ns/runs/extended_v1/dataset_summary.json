@@ -1,0 +1,22 @@
+{
+  "selected_stations": 32699,
+  "rejected_stations": 117,
+  "nominal_groups": 130,
+  "training": {
+    "stations": 26191,
+    "muon_positive": 3755,
+    "muon_negative": 22436,
+    "groups": 105
+  },
+  "validation": {
+    "stations": 6508,
+    "muon_positive": 954,
+    "muon_negative": 5554,
+    "groups": 25
+  },
+  "positive_weight": 5.9749667110519304,
+  "trace_scale": 9.167015075683594,
+  "trace_pe_agreement": 1.0,
+  "max_trace_pe_error": 0.0,
+  "reference_checkpoint": null
+}

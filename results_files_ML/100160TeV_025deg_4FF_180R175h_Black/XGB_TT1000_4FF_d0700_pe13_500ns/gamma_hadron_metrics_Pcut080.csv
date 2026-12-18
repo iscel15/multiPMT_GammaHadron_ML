@@ -1,0 +1,3 @@
+,P_cut,D_mu_cut,Gamma_efficiency,Surviving_gammas,Surviving_protons,Proton_FPR,Rejection,Quality_factor
+Fixed gamma efficiency,0.8,4.345176482200624,0.7993920972644377,263.0,7.0,0.011494252873563218,87.0,7.456233103229053
+Validation-selected cut,0.8,4.415451276302338,0.8237082066869301,271.0,7.0,0.011494252873563218,87.0,7.683038672909024

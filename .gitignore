@@ -228,3 +228,13 @@ pictures/**/*.pdf
 # Ignore txt files only in selected output directories
 output_files_ML/**/*.txt
 results_files_ML/**/*.txt
+# Local simulation data and backups
+/dfs_feats/
+/dfs_traces/
+/report/
+/lightgbm_tt250_checkpoints/
+/ML_multiPMT-20261021T145750Z-1-001/
+
+*.zip
+*.bak
+*:Zone.Identifier

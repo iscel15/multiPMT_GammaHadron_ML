@@ -1,0 +1,20 @@
+{
+  "selected_stations": 32699,
+  "rejected_stations": 117,
+  "ambiguous_signatures": 1,
+  "excluded_ambiguous": 2,
+  "training": {
+    "stations": 26190,
+    "muon_positive": 3755,
+    "muon_negative": 22435
+  },
+  "validation": {
+    "stations": 6507,
+    "muon_positive": 954,
+    "muon_negative": 5553
+  },
+  "positive_weight": 5.974700399467377,
+  "reference_partition": "/home/funcionari/tesis-swgo/multiPMT_GammaHadron_ML/models_ML/RingCNN_ST_B_TT1000_4FF/100160TeV_025deg_4FF_180R175h_Black/13petrain_13petest_500ns/runs/extended_v1/station_partitions.parquet",
+  "reference_group_disjoint": true,
+  "signature_multiset_agreement": true
+}

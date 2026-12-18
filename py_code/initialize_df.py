@@ -108,7 +108,17 @@ def get_ord_df(df : pd.DataFrame, base : str):
             **({"Nom_Th": df["Nominal_Theta"]} if "Nominal_Theta" in df.columns else {}),
             **({"Nom_X_C": df["Nominal_XCore"]} if "Nominal_XCore" in df.columns else {}),
             **({"Nom_Y_C": df["Nominal_YCore"]} if "Nominal_YCore" in df.columns else {}),
-            **({"T_C": df["T_C"]} if "T_C" in df.columns else {}),
+           # ============================================================
+# ADDED: reconstructed shower quantities
+# ============================================================
+
+**({"Reco_Energy": df["Reco_Energy"]} if "Reco_Energy" in df.columns else {}),
+**({"Reco_XCore": df["Reco_XCore"]} if "Reco_XCore" in df.columns else {}),
+**({"Reco_YCore": df["Reco_YCore"]} if "Reco_YCore" in df.columns else {}),
+**({"Reco_Theta": df["Reco_Theta"]} if "Reco_Theta" in df.columns else {}),
+**({"Reco_Phi": df["Reco_Phi"]} if "Reco_Phi" in df.columns else {}),
+
+**({"T_C": df["T_C"]} if "T_C" in df.columns else {}),
             **({"frac_mu": df["frac_mu"]} if "frac_mu" in df.columns else {}),
             "IsThereMuon": df["IsThereMuon"]
             })

@@ -1,0 +1,2 @@
+model,P_cut,D_mu_cut_validation,validation_proton_FPR,test_gamma_efficiency,test_proton_residual,test_Q_at_validation_cut,n_gamma_test,n_proton_test
+XGBoost TT1000 | 4FF,0.6923076923076923,5.3230588197708135,0.004,0.78419452887538,0.014778325123152709,6.4507646833785035,329,609

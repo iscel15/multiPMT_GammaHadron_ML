@@ -1,0 +1,13 @@
+Model,station_count_mismatches,truth_count_mismatches
+XGBoost IC,0,0
+XGBoost TT1000,0,0
+XGBoost TT250,0,0
+XGBoost TT125,0,0
+LightGBM IC,0,0
+LightGBM TT1000,0,0
+LightGBM TT250,0,0
+LightGBM TT125,0,0
+CatBoost TT1000,0,0
+CatBoost TT250,0,0
+CatBoost TT125,0,0
+CatBoost IC,0,0

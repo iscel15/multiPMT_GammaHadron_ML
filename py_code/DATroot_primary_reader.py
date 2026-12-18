@@ -1,6 +1,24 @@
 import pandas as pd
 import numpy as np
 
+# ============================================================
+# ADDED: reconstructed shower information
+# ============================================================
+
+def get_reconstructed_event_info(primary: pd.DataFrame):
+    """
+    Extract reconstructed event-level quantities and return them
+    as scalar values to be propagated to every station of the shower.
+    """
+
+    return {
+        "Reco_Energy": float(primary["Reco_Energy"].iloc[0]),
+        "Reco_XCore": float(primary["Reco_XCore"].iloc[0]),
+        "Reco_YCore": float(primary["Reco_YCore"].iloc[0]),
+        "Reco_Theta": float(primary["Reco_Theta"].iloc[0]),
+        "Reco_Phi": float(primary["Reco_Phi"].iloc[0]),
+    }
+####
 
 def get_stations_info(primary: pd.DataFrame, tank_pos_file_path : str, number_of_channels: int = 31381, channels_per_stations: int = 7):
 
@@ -238,6 +256,16 @@ def get_st_lvl_test_df(primary : pd.DataFrame, number_of_channels: int = 31381, 
         "IsThereMuon" : aretheremuon
     })
 
+    
+    # ============================================================
+    # ADDED: propagate reconstructed shower quantities
+    # ============================================================
+
+    reco_info = get_reconstructed_event_info(dummy)
+
+    for column, value in reco_info.items():
+        df_event_level[column] = value
+
     return df_event_level
 
 def get_st_lvl_train_sm_df(primary : pd.DataFrame, number_of_channels: int = 31381, channels_per_stations: int = 7, max_time:float = 100):
@@ -399,7 +427,14 @@ def get_st_lvl_train_sm_df(primary : pd.DataFrame, number_of_channels: int = 313
         "IsThereMuon" : aretheremuon
     })
 
-    return df_event_level
+      # ============================================================
+    # ADDED: propagate reconstructed shower quantities
+    # ============================================================
+
+    reco_info = get_reconstructed_event_info(dummy)
+
+    for column, value in reco_info.items():
+        df_event_level[column] = value
 
 def get_st_lvl_train_nmu_df(primary : pd.DataFrame, number_of_channels: int = 31381, channels_per_stations: int = 7, max_time:float = 100):
 
@@ -559,4 +594,11 @@ def get_st_lvl_train_nmu_df(primary : pd.DataFrame, number_of_channels: int = 31
         "IsThereMuon" : aretheremuon
     })
 
-    return df_event_level
+       # ============================================================
+    # ADDED: propagate reconstructed shower quantities
+    # ============================================================
+
+    reco_info = get_reconstructed_event_info(dummy)
+
+    for column, value in reco_info.items():
+        df_event_level[column] = value

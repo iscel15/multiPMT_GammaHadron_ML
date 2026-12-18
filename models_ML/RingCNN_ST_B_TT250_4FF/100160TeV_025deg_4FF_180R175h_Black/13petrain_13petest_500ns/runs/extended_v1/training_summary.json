@@ -1,0 +1,17 @@
+{
+  "best_epoch": 52,
+  "completed_epochs": 72,
+  "best_pr_auc": 0.7917896637417208,
+  "stop_reason": "early_stopping",
+  "validation_baseline": 0.14658881723880768,
+  "validation_metrics": {
+    "PR_AUC": 0.7917896637417208,
+    "ROC_AUC": 0.9659281957438649,
+    "TPR_at_target_FPR": 0.610062893081761,
+    "FPR_at_target": 0.02988836874324811,
+    "Threshold_at_target_FPR": 0.9325679540634155,
+    "TPR_at_08": 0.8218029350104822,
+    "FPR_at_08": 0.06337774576881527,
+    "Loss": 0.373692464822996
+  }
+}

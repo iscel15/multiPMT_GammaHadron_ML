@@ -1,0 +1,5 @@
+Model,station_count_mismatches,truth_count_mismatches,partition_mismatches
+XGBoost TT1000,0,0,0
+LightGBM TT1000,0,0,0
+CatBoost TT1000,0,0,0
+RingCNN-ST-B TT1000 [extended_v1],0,0,0
